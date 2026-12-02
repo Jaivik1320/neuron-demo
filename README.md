@@ -1,4 +1,4 @@
-# Neuron — Engineering Intelligence Platform v2.0
+# Neuron - Engineering Intelligence Platform v2.0
 
 > Full-stack RAG + Agentic AI for manufacturing and industrial engineering.  
 > Built with Python · FastAPI · React 18 · TypeScript · WebSocket
@@ -44,15 +44,15 @@ neuron-v2/
 
 | Eclipse Requirement | Neuron Feature |
 |---|---|
-| RAG pipeline | `/api/rag/query` — FAISS IVF + pgvector + cross-encoder rerank |
-| Multi-step agents | `/api/agent/run` — 7-step: intent → decompose → retrieve → rerank → context → generate → guardrails |
+| RAG pipeline | `/api/rag/query` - FAISS IVF + pgvector + cross-encoder rerank |
+| Multi-step agents | `/api/agent/run` - 7-step: intent → decompose → retrieve → rerank → context → generate → guardrails |
 | Eval harness | `/api/eval/run` — ROUGE-L + groundedness scoring, run history |
-| Data pipelines | `/api/pipeline/trigger` — 6-stage: extract → validate → transform → embed → index → verify |
+| Data pipelines | `/api/pipeline/trigger` - 6-stage: extract → validate → transform → embed → index → verify |
 | Local LLMs | Local LLM panel — Ollama/llama.cpp, Qwen2.5-14B, Llama-3.1-8B |
 | Vector search | FAISS IVF-Flat (384-dim), bge-large-en-v1.5 (1024-dim) |
 | Python backend | FastAPI + Uvicorn + Pydantic + asyncio |
 | React/TypeScript | React 18 + TypeScript + esbuild |
-| WebSocket | `/ws` — real-time event broadcast |
+| WebSocket | `/ws` - real-time event broadcast |
 | Industrial domain | 12 engineering docs: SOPs, PLC codes, MES/SAP, predictive maintenance |
 | Azure CI/CD | Azure OpenShift runbook in KB (kb-011) |
 
